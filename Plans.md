@@ -1,0 +1,1 @@
+Add A Config file so you don't have to edit the .py file
